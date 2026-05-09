@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <div class="card">
+        <form id="miFormulario" action="https://formspree.io/f/mnjwzlez" method="POST">
+
+            <div class="form-group">
+                <label for="name">Nombre <span class="required">*</span></label>
+                <input type="text" id="name" name="name" required placeholder="Ej: María">
+            </div>
+
+            <div class="form-group">
+                <label for="apellido">Apellido <span class="required">*</span></label>
+                <input type="text" id="apellido" name="apellido" required placeholder="Ej: García">
+            </div>
+
+            <div class="form-group">
+                <label for="ciudad">Ciudad <span class="required">*</span></label>
+                <input type="text" id="ciudad" name="ciudad" required placeholder="Ej: Madrid">
+            </div>
+
+            <div class="form-group">
+                <label for="fecha">Fecha de nacimiento <span class="required">*</span></label>
+                <input type="date" id="fecha" name="fecha" required>
+                <p id="mensajeEdad" class="error-message"></p>
+            </div>
+
+            <div class="form-group">
+                <label for="cp">Código Postal <span class="required">*</span></label>
+                <input type="text" id="cp" name="cp" required placeholder="Ej: 28002">
+                <p id="mensajeCP" class="error-message"></p>
+            </div>
+
+            <div class="form-group">
+                <label for="saldo">Saldo (€)</label>
+                <input type="text" id="saldo" name="saldo" placeholder="Ej: 100">
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Teléfono <span class="required">*</span></label>
+                <input type="tel" id="phone" name="phone" required placeholder="Ej: 600 123 456">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email <span class="required">*</span></label>
+                <input type="email" id="email" name="email" required placeholder="correo@ejemplo.com">
+            </div>
+
+            <div class="form-group">
+                <label for="dni">DNI <span class="required">*</span></label>
+                <input type="text" id="dni" name="dni" required placeholder="Ej: 12345678Z">
+                <p id="mensajeDNI" class="error-message"></p>
+            </div>
+
+            <div class="form-group">
+                <label for="cuenta">IBAN <span class="required">*</span></label>
+                <input type="text" id="cuenta" name="cuenta" required placeholder="Ej: ES91 2100 0418 4502 0005 1332">
+            </div>
+
+            <p id="mensajeError" class="error-message"></p>
+
+            <button type="submit">Enviar</button>
+
+        </form>
+    </div>
+
+    <script src="main.js" defer></script>
+
+</body>
+
+</html>
